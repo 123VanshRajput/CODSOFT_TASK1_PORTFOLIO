@@ -1,93 +1,27 @@
-# 🌐 Vansh Rajput Portfolio
+# Vansh Rajput — Developer Portfolio
 
-A modern, responsive, and interactive personal portfolio website built using **HTML, CSS, and JavaScript**. This project showcases my skills, projects, and journey as a Full Stack Web Developer and Cyber Security learner.
+A lightweight multi-page portfolio built with HTML5, CSS3 and vanilla JavaScript ES modules. It is designed for static hosting on Netlify and does not require a build step or a package manager.
 
-## 🚀 Live Demo
+## Pages
 
-🔗 https://vansh-portfolio-codsof.netlify.app/
+- `index.html` — introduction and featured work
+- `about.html` — background and interests
+- `projects.html` — project showcase and notes
+- `project-vu-pitara.html` — VU-PITARA project detail
+- `skills.html` — skills grouped by area
+- `experience.html` — internship, education and school milestones
+- `contact.html` — contact details and email-client form
 
-## 📂 GitHub Repository
+## Run locally
 
-🔗 https://github.com/123VanshRajput/CODSOFT_TASK1_PORTFOLIO
+Serve this folder with any static web server (for example, VS Code Live Server); opening the HTML files directly can block JavaScript ES module imports. The contact form prepares a message in the visitor’s configured email app; it does not submit data to a backend.
 
----
+## Structure
 
-## ✨ Features
+- `css/variables.css` contains the color and layout tokens.
+- `css/redesign.css` contains the shared responsive design system.
+- `js/` contains the theme, navigation, scroll, reveal and contact interactions.
+- `images/` contains the supplied portrait and project screenshots where available.
+- `assets/resume/` contains the supplied resume PDF.
 
-- Responsive Design
-- Dark / Light Theme
-- Smooth Scrolling
-- Animated UI
-- Typing Effect
-- Resume Download
-- Project Showcase
-- Contact Form
-- Modern UI/UX
-
----
-
-## 🛠 Tech Stack
-
-- HTML5
-- CSS3
-- JavaScript (ES6)
-
----
-
-## 📁 Folder Structure
-
-```
-CODSOFT_TASK1_PORTFOLIO
-│
-├── assets/
-├── css/
-├── js/
-├── index.html
-├── style.css
-└── README.md
-```
-
----
-
-## 📸 Preview
-
-### 💻 Desktop View
-
-![Desktop Preview](images/Screenshot_11-7-2026_9354_vansh-portfolio-codsof.netlify.app.jpeg)
-
-### 📱 Mobile View
-
-![Mobile Preview](images/IMG_20260711_093558.jpg)
-
-## 📥 Installation
-
-```bash
-git clone https://github.com/123VanshRajput/CODSOFT_TASK1_PORTFOLIO.git
-```
-
-Open `index.html` in your browser.
-
----
-
-## 📌 Future Improvements
-
-- Better Animations
-- More Projects
-- Backend Contact Form
-- SEO Optimization
-- Accessibility Improvements
-
----
-
-## 👨‍💻 Author
-
-**Vansh Rajput**
-
-GitHub:
-https://github.com/123VanshRajput
-
----
-
-## 📄 License
-
-This project was developed for the **CodSoft Web Development Internship (Task 1)**.
+The canonical URL is intentionally omitted pending confirmation of the permanent domain. The current sitemap and robots file use the existing Netlify deployment URL.

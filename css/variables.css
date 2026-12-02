@@ -1,72 +1,51 @@
 :root {
-  --primary-color: #7c3aed;
-  --secondary-color: #22d3ee;
-  --background-color: #060816;
-  --surface-color: rgba(17, 24, 39, 0.78);
-  --surface-elevated: #121c31;
-  --surface-muted: #0b1020;
-  --card-color: rgba(15, 23, 42, 0.92);
-  --text-color: #f8fafc;
-  --secondary-text: #a9b4c9;
-  --border-color: rgba(255, 255, 255, 0.12);
-
+  color-scheme: dark;
+  --primary-color: #9c61ff;
+  --secondary-color: #35cfff;
+  --background-color: #030817;
+  --surface-color: #0a1328;
+  --surface-elevated: #111d37;
+  --surface-muted: #060d1d;
+  --card-color: #0b142b;
+  --text-color: #f5f6ff;
+  --secondary-text: #b9c3d8;
+  --muted-text: #8491ae;
+  --border-color: rgba(154, 174, 218, 0.16);
   --font-heading: "Poppins", sans-serif;
   --font-body: "Poppins", sans-serif;
-
-  --space-1: 0.25rem;
-  --space-2: 0.5rem;
-  --space-3: 0.75rem;
-  --space-4: 1rem;
-  --space-5: 1.25rem;
-  --space-6: 1.5rem;
-  --space-7: 2rem;
-  --space-8: 3rem;
-
-  --radius-sm: 0.5rem;
-  --radius-button: 0.85rem;
-  --radius-md: 0.9rem;
+  --container-width: 1240px;
+  --content-width: 1240px;
+  --radius-sm: 0.45rem;
+  --radius-button: 999px;
+  --radius-md: 0.7rem;
   --radius-lg: 1rem;
-  --radius-xl: 1.25rem;
-  --radius-card: 1rem;
+  --radius-card: 0.85rem;
   --radius-pill: 999px;
-
-  --shadow-sm: 0 10px 25px rgba(2, 6, 23, 0.30);
-  --shadow-md: 0 20px 50px rgba(2, 6, 23, 0.35);
-  --shadow-lg: 0 30px 70px rgba(2, 6, 23, 0.45);
-
-  --transition-fast: 0.2s ease;
-  --transition-normal: 0.3s ease;
-  --transition-slow: 0.45s ease;
-
-  --primary-alpha: rgba(124, 58, 237, 0.18);
-  --accent-soft: rgba(34, 211, 238, 0.15);
-  --glow-shadow: 0 0 0 1px rgba(124, 58, 237, 0.22);
-  --overlay-alpha: rgba(6, 8, 22, 0.84);
-  --project-hover-shadow: 0 24px 54px rgba(2, 6, 23, 0.34);
-  --hero-image-size: 380px;
-
-  --content-width: 1200px;
-  --container-width: 1200px;
-
+  --shadow-sm: 0 10px 24px rgba(0, 0, 0, 0.16);
+  --shadow-md: 0 16px 38px rgba(0, 0, 0, 0.22);
+  --transition-fast: 0.18s ease;
+  --transition-normal: 0.25s ease;
+  --primary-alpha: rgba(156, 97, 255, 0.12);
+  --accent-soft: rgba(53, 207, 255, 0.09);
   --z-index-navbar: 1000;
   --z-index-overlay: 1100;
-  --z-index-modal: 1200;
 }
 
 :root[data-theme="light"] {
-  --background-color: #f5f7ff;
+  color-scheme: light;
+  --primary-color: #7543ce;
+  --secondary-color: #087c9c;
+  --background-color: #f3f5f8;
   --surface-color: #ffffff;
-  --surface-elevated: #eef2ff;
-  --surface-muted: #f7f9ff;
+  --surface-elevated: #e8edf4;
+  --surface-muted: #edf1f5;
   --card-color: #ffffff;
-  --text-color: #111827;
-  --secondary-text: #475569;
-  --border-color: #dde4f0;
-  --shadow-sm: 0 10px 24px rgba(15, 23, 42, 0.07);
-  --shadow-md: 0 18px 44px rgba(15, 23, 42, 0.1);
-  --shadow-lg: 0 24px 60px rgba(15, 23, 42, 0.14);
-  --overlay-alpha: rgba(15, 23, 42, 0.72);
-  --project-hover-shadow: 0 18px 40px rgba(15, 23, 42, 0.12);
-  --primary-alpha: rgba(124, 58, 237, 0.12);
-  --accent-soft: rgba(34, 211, 238, 0.14);
+  --text-color: #162133;
+  --secondary-text: #48566c;
+  --muted-text: #637187;
+  --border-color: rgba(22, 38, 61, 0.16);
+  --shadow-sm: 0 10px 24px rgba(19, 30, 50, 0.06);
+  --shadow-md: 0 16px 38px rgba(19, 30, 50, 0.09);
+  --primary-alpha: rgba(117, 83, 208, 0.1);
+  --accent-soft: rgba(5, 120, 144, 0.09);
 }

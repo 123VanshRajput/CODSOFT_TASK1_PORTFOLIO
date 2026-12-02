@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://vansh-portfolio-codsof.netlify.app/sitemap.xml

@@ -1,6 +1,7 @@
 export function initTheme() {
   const root = document.documentElement;
   const themeToggle = document.getElementById("theme-toggle");
+  const themeIcon = themeToggle?.querySelector("i");
 
   const safeGet = (key) => {
     try {
@@ -29,6 +30,8 @@ export function initTheme() {
       themeToggle.setAttribute("aria-pressed", String(isLight));
       themeToggle.setAttribute("aria-label", isLight ? "Switch to dark mode" : "Switch to light mode");
     }
+    themeIcon?.classList.toggle("fa-sun", isLight);
+    themeIcon?.classList.toggle("fa-moon", !isLight);
   };
 
   applyButtonState();

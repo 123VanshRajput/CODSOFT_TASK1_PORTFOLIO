@@ -1,5 +1,5 @@
 export function initRevealAnimations() {
-  const revealTargets = document.querySelectorAll(".section, .card, .skill-card, .info-card, .project-card");
+  const revealTargets = document.querySelectorAll(".reveal");
 
   if (!("IntersectionObserver" in window)) {
     revealTargets.forEach((item) => item.classList.add("in-view"));
@@ -18,8 +18,5 @@ export function initRevealAnimations() {
     { threshold: 0.15 }
   );
 
-  revealTargets.forEach((item) => {
-    item.classList.add("reveal");
-    observer.observe(item);
-  });
+  revealTargets.forEach((item) => observer.observe(item));
 }
