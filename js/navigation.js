@@ -8,7 +8,7 @@ export function initNavigation() {
   if (!navToggle || !navList) return;
 
   const currentPage = window.location.pathname.split("/").pop() || "index.html";
-  const activePage = currentPage === "project-vu-pitara.html" ? "projects.html" : currentPage;
+  const activePage = currentPage.startsWith("project-") ? "projects.html" : currentPage;
   links.forEach((link) => {
     const isCurrent = link.getAttribute("href") === activePage;
     link.classList.toggle("active", isCurrent);

@@ -133,9 +133,13 @@ button {
   transition: color var(--transition-fast), border-color var(--transition-fast), background var(--transition-fast);
 }
 
-.nav-link:hover,
-.nav-link.active {
+.nav-link:hover {
   color: var(--text-color);
+}
+
+.nav-links .nav-link.active {
+  color: var(--primary-color);
+  font-weight: 600;
 }
 
 .nav-links .nav-link::after {
@@ -146,7 +150,8 @@ button {
   height: 2px;
   transform: scaleX(0);
   transform-origin: left;
-  background: var(--primary-color);
+  border-radius: var(--radius-button);
+  background: linear-gradient(90deg, var(--primary-color), var(--secondary-color));
   content: "";
   transition: transform var(--transition-fast);
 }
